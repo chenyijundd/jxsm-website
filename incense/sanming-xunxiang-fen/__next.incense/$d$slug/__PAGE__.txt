@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[95438,["/jxsm-website/_next/static/chunks/1yjrv7wluz4zx.js","/jxsm-website/_next/static/chunks/14mrh2-p_w84d.js","/jxsm-website/_next/static/chunks/0zxx1knvaq9i3.js"],"ProductDetail"]
+3:I[97367,["/jxsm-website/_next/static/chunks/1yjrv7wluz4zx.js","/jxsm-website/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"product":{"slug":"sanming-xunxiang-fen","name":"九霄叁朙熏香粉","tagline":"古法配制，纯天然草本熏香","category":"核心香品","image":"/images/incense-natural-relief.jpg","myth":"熏香粉以传统古法配制，精选天然草本香材，经研磨、调配、陈化等多道工序精制而成。不添加任何化学香精，保留本草本真香气。使用时以香篆压印或直接焚烧，烟气清雅悠远，可净化空间、安定心神。","description":"此香非凡香，乃元始天尊所赐微妙解脱之香。以古法配制，纯天然本草，无化学添加。燃一缕香烟，身心清净，烦恼渐消。","effect":["清净身心","安神助眠","禅修辅助","净化空间","提升正念"],"priceRange":"¥109 - ¥319"},"backHref":"/jxsm-website/incense","backLabel":"返回自然之香"}],[["$","script","script-0",{"src":"/jxsm-website/_next/static/chunks/0zxx1knvaq9i3.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"xuel7hdOQ3nefD3y4RmPq"}
+5:null

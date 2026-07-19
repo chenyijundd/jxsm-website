@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[95438,["/jxsm-website/_next/static/chunks/1yjrv7wluz4zx.js","/jxsm-website/_next/static/chunks/14mrh2-p_w84d.js","/jxsm-website/_next/static/chunks/0zxx1knvaq9i3.js"],"ProductDetail"]
+3:I[97367,["/jxsm-website/_next/static/chunks/1yjrv7wluz4zx.js","/jxsm-website/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"product":{"slug":"jiuxiao-thunder-beads","name":"九霄神雷手串","tagline":"引九天雷霆之力，护身安神","category":"手串系列","image":"/images/jewelry-thunder.jpg","myth":"千年后练成九霄神雷术，能引九天雷霆之力。雷者，天地之正气，能破一切邪祟。","description":"精选雷击木/黑曜石/金刚菩提等至阳材质，配以九霄神雷符文精制而成。正气充沛，辟邪护身。","effect":["辟邪护身","增强正气","提升决断力"],"priceRange":"¥268 - ¥898"},"backHref":"/jxsm-website/jewelry","backLabel":"返回天珍异宝"}],[["$","script","script-0",{"src":"/jxsm-website/_next/static/chunks/0zxx1knvaq9i3.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"xuel7hdOQ3nefD3y4RmPq"}
+5:null

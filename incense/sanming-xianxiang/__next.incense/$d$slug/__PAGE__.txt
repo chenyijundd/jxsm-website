@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[95438,["/jxsm-website/_next/static/chunks/1yjrv7wluz4zx.js","/jxsm-website/_next/static/chunks/14mrh2-p_w84d.js","/jxsm-website/_next/static/chunks/0zxx1knvaq9i3.js"],"ProductDetail"]
+3:I[97367,["/jxsm-website/_next/static/chunks/1yjrv7wluz4zx.js","/jxsm-website/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"product":{"slug":"sanming-xianxiang","name":"九霄叁朙线香","tagline":"天然香材，手工制作，香气清正悠远","category":"养生香品","image":"/images/incense-taihe.jpg","myth":"线香以天然香材按传统工艺手工制作，香气清正绵长。以太和真炁为理念，精选道地香材，调和五脏六腑之气。燃一支，满室生香，身心俱安，适合日常阅读、品茶、静思时使用。","description":"以太和真炁为理念，精选道地香材，调理五脏六腑之气，使身心回归清净光明之境。","effect":["调理气息","静心安神","冥想修行","日常养生"],"priceRange":"¥128 - ¥398"},"backHref":"/jxsm-website/incense","backLabel":"返回自然之香"}],[["$","script","script-0",{"src":"/jxsm-website/_next/static/chunks/0zxx1knvaq9i3.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"xuel7hdOQ3nefD3y4RmPq"}
+5:null

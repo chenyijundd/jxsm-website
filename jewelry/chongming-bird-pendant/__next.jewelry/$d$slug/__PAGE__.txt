@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[95438,["/jxsm-website/_next/static/chunks/1yjrv7wluz4zx.js","/jxsm-website/_next/static/chunks/14mrh2-p_w84d.js","/jxsm-website/_next/static/chunks/0zxx1knvaq9i3.js"],"ProductDetail"]
+3:I[97367,["/jxsm-website/_next/static/chunks/1yjrv7wluz4zx.js","/jxsm-website/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"product":{"slug":"chongming-bird-pendant","name":"重明鸟玉佩","tagline":"九光八色之韫，上古神鸟护持","category":"玉佩系列","image":"/images/jewelry-chongming.jpg","myth":"玄朙先生入昆仑秘境历练，寻得上古神兽重明鸟，披九光八色之韫，灵锦之囊，金书玉篆，微妙秘密，运御乾坤。","description":"以至纯玉石雕刻重明鸟图腾，九光八色之韫化于玉中。佩戴于身，神鸟护持，光明照彻。","effect":["护身辟邪","增长智慧","提升气场"],"priceRange":"¥398 - ¥1,298"},"backHref":"/jxsm-website/jewelry","backLabel":"返回天珍异宝"}],[["$","script","script-0",{"src":"/jxsm-website/_next/static/chunks/0zxx1knvaq9i3.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"xuel7hdOQ3nefD3y4RmPq"}
+5:null

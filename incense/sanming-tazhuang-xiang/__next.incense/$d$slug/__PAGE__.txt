@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[95438,["/jxsm-website/_next/static/chunks/1yjrv7wluz4zx.js","/jxsm-website/_next/static/chunks/14mrh2-p_w84d.js","/jxsm-website/_next/static/chunks/0zxx1knvaq9i3.js"],"ProductDetail"]
+3:I[97367,["/jxsm-website/_next/static/chunks/1yjrv7wluz4zx.js","/jxsm-website/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"product":{"slug":"sanming-tazhuang-xiang","name":"九霄叁朙塔状香","tagline":"观烟观心，辅助修行专注","category":"修行香品","image":"/images/incense-duanzhang.jpg","myth":"塔状香因形似宝塔而得名，采用传统塔香工艺制作。燃烧时烟气自上而下垂流，可观烟观心，帮助收摄心神、专注当下。适合冥想、禅坐等需要深度专注的修行场合。","description":"修行专用香品，辅助断除烦恼障碍。燃香之时，观想十障消散，心灵回归太虚清净本来面目。","effect":["辅助断障","禅修冥想","心灵净化","修行伴侣"],"priceRange":"¥198 - ¥598"},"backHref":"/jxsm-website/incense","backLabel":"返回自然之香"}],[["$","script","script-0",{"src":"/jxsm-website/_next/static/chunks/0zxx1knvaq9i3.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"xuel7hdOQ3nefD3y4RmPq"}
+5:null

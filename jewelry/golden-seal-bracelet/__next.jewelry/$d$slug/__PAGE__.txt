@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[95438,["/jxsm-website/_next/static/chunks/1yjrv7wluz4zx.js","/jxsm-website/_next/static/chunks/14mrh2-p_w84d.js","/jxsm-website/_next/static/chunks/0zxx1knvaq9i3.js"],"ProductDetail"]
+3:I[97367,["/jxsm-website/_next/static/chunks/1yjrv7wluz4zx.js","/jxsm-website/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"product":{"slug":"golden-seal-bracelet","name":"九霄宝印手链","tagline":"掌九霄刑罚，印护周全","category":"手串系列","image":"/images/jewelry-seal.jpg","myth":"叁朙因功绩卓著，获天帝赐九霄宝印，掌九霄刑罚。宝印在手，万邪不侵。","description":"以古法银鎏金工艺制成九霄宝印坠饰，配以天然朱砂/南红玛瑙串制。宝印随身，正气常伴。","effect":["护身正气","事业顺遂","权威护持"],"priceRange":"¥328 - ¥968"},"backHref":"/jxsm-website/jewelry","backLabel":"返回天珍异宝"}],[["$","script","script-0",{"src":"/jxsm-website/_next/static/chunks/0zxx1knvaq9i3.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"xuel7hdOQ3nefD3y4RmPq"}
+5:null
