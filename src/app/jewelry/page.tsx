@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { jewelryProducts } from "@/data/products";
 import { ProductCard } from "@/components/ProductCard";
 import { SectionTitle } from "@/components/Section";
@@ -24,7 +25,7 @@ export default function JewelryPage() {
       <div className="mb-12 p-6 border border-vermillion/30 bg-vermillion/5 rounded-lg text-center">
         <p className="text-sm text-ink/70">
           所有饰品请通过微信小程序购买，确保正品与服务质量。
-          <a href="/contact" className="text-vermillion ml-2 hover:underline">查看购买方式 →</a>
+          <Link href="/contact" className="text-vermillion ml-2 hover:underline">查看购买方式 →</Link>
         </p>
       </div>
 

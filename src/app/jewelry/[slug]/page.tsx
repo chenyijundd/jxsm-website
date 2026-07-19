@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { jewelryProducts } from "@/data/products";
+import { BASE_PATH } from "@/lib/constants";
 import { ProductDetail } from "@/components/ProductDetail";
 
 export function generateStaticParams() {
@@ -21,5 +22,5 @@ export default async function JewelryDetailPage({ params }: { params: Promise<{ 
   const { slug } = await params;
   const product = jewelryProducts.find((p) => p.slug === slug);
   if (!product) notFound();
-  return <ProductDetail product={product} backHref="/jewelry" backLabel="返回天珍异宝" />;
+  return <ProductDetail product={product} backHref={`${BASE_PATH}/jewelry`} backLabel="返回天珍异宝" />;
 }
