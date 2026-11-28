@@ -4,7 +4,7 @@ export const site = {
   name: "九霄叁明",
   slogan: "断障生清净 · 闻香得自然",
   description: "九霄叁明官方网站——玄朙先生品牌阵地。传承断障法门，弘扬自然之香与天珍异宝文化。",
-  url: "https://jiuxiaosanming.com",
+  url: "https://jxsm.aidocsaas.com",
   company: {
     fullName: "洞口叁明文化传播有限公司",
     shortName: "叁明文化",
@@ -27,7 +27,7 @@ export const site = {
     wechat: { name: "九霄叁朙", qrcode: "/images/wechat-qrcode.png" },
     miniprogram: { name: "洞口叁明", qrcode: "/images/dksmxcx.jpg" },
     enterpriseWechat: [
-      { role: "客服咨询", name: "叁明文化客服", qrcode: "/images/ewm-kefu.png" },
+      { role: "客服咨询", name: "sz13430911493", qrcode: "/images/ewm-kefu.png" },
       { role: "商务合作", name: "叁明文化商务", qrcode: "/images/ewm-biz.png" },
     ],
     fanGroups: Array.from({ length: 15 }, (_, i) => ({

@@ -134,12 +134,12 @@ export default function HomePage() {
               { icon: "🎵", label: "抖音", desc: site.platforms.douyin.name },
               { icon: "💬", label: "微信公众号", desc: site.platforms.wechat.name },
               { icon: "🛒", label: "微信小程序", desc: site.platforms.miniprogram.name },
-              { icon: "💼", label: "企业微信", desc: "商务合作与咨询" },
+              { icon: "💼", label: "企业微信", desc: `${site.platforms.enterpriseWechat[0].name}` },
             ].map((p) => (
               <div key={p.label} className="p-4 border border-paper/10 rounded-lg">
                 <span className="text-2xl">{p.icon}</span>
                 <h3 className="mt-2 text-sm font-bold text-gold">{p.label}</h3>
-                <p className="text-xs text-paper/40 mt-1">{p.desc}</p>
+                <p className="text-xs text-paper/80 mt-1 font-bold">{p.desc}</p>
               </div>
             ))}
           </div>

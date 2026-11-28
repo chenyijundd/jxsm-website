@@ -32,6 +32,9 @@ jobs:
 
       - name: Build
         run: npm run build
+        env:
+          # GitHub Pages 子路径部署；Cloudflare 上构建时不要设置此变量
+          NEXT_PUBLIC_BASE_PATH: /jxsm-website
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
